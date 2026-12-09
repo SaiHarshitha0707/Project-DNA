@@ -1,0 +1,122 @@
+Dataset,Original Class,Unified Class,Decision
+ElectroCom61,1-5-Volt-Battery,1-5-Volt-Battery,Reviewed
+ElectroCom61,3-3-Volt-Battery,3-3-Volt-Battery,Reviewed
+ElectroCom61,7-Segment-Display,7-Segment-Display,Reviewed
+ElectroCom61,9-Volt-Battery,9-Volt-Battery,Reviewed
+ElectroCom61,Arduino-Mega,Arduino-Mega,Reviewed
+ElectroCom61,Arduino-Nano,Arduino-Nano,Reviewed
+ElectroCom61,Arduino-Uno,Arduino-Uno,Reviewed
+ElectroCom61,BJT-Transistor,BJT-Transistor,Reviewed
+ElectroCom61,Bluetooth-Module,Bluetooth-Module,Reviewed
+ElectroCom61,Breadboard,Breadboard,Reviewed
+ElectroCom61,Bridge-Rectifier,Bridge-Rectifier,Reviewed
+ElectroCom61,Buck-Converter,Buck-Converter,Reviewed
+ElectroCom61,Buzzer,Buzzer,Reviewed
+ElectroCom61,Capacitor-10mf,Capacitor-10mf,Reviewed
+ElectroCom61,Capacitor-470mf,Capacitor-470mf,Reviewed
+ElectroCom61,DC-Motor,DC-Motor,Reviewed
+ElectroCom61,Diode,Diode,Reviewed
+ElectroCom61,ESP32,ESP32,Reviewed
+ElectroCom61,ESP32-CAM,ESP32-CAM,Reviewed
+ElectroCom61,FT-232-USB-Serial-Module,FT-232-USB-Serial-Module,Reviewed
+ElectroCom61,Film-Capacitor,Film-Capacitor,Reviewed
+ElectroCom61,Fuse,Fuse,Reviewed
+ElectroCom61,Fuse-Base,Fuse-Base,Reviewed
+ElectroCom61,GSM-Module,GSM-Module,Reviewed
+ElectroCom61,Gas-Sensor,Gas-Sensor,Reviewed
+ElectroCom61,Heat-Sink,Heat-Sink,Reviewed
+ElectroCom61,High-Voltage-Ceramic-Capacitor,High-Voltage-Ceramic-Capacitor,Reviewed
+ElectroCom61,Humidity-Sensor,Humidity-Sensor,Reviewed
+ElectroCom61,IC-Base-14-Pin,IC-Base-14-Pin,Reviewed
+ElectroCom61,IC-Base-28-Pin,IC-Base-28-Pin,Reviewed
+ElectroCom61,IC-Chip,IC-Chip,Reviewed
+ElectroCom61,IGBT,IGBT,Reviewed
+ElectroCom61,IR-Sensor,IR-Sensor,Reviewed
+ElectroCom61,Inductor,Inductor,Reviewed
+ElectroCom61,Keypad,Keypad,Reviewed
+ElectroCom61,LCD-Display,LCD-Display,Reviewed
+ElectroCom61,LDR-Sensor,LDR-Sensor,Reviewed
+ElectroCom61,LED-Light,LED-Light,Reviewed
+ElectroCom61,Low-Voltage-Ceramic-Capacitor,Low-Voltage-Ceramic-Capacitor,Reviewed
+ElectroCom61,MLC-Capacitor,MLC-Capacitor,Reviewed
+ElectroCom61,MOSFET,MOSFET,Reviewed
+ElectroCom61,Motion-Sensor,Motion-Sensor,Reviewed
+ElectroCom61,Motor-Driver,Motor-Driver,Reviewed
+ElectroCom61,NTC-Thermistor,NTC-Thermistor,Reviewed
+ElectroCom61,OLED-Display,OLED-Display,Reviewed
+ElectroCom61,Pin-Header,Pin-Header,Reviewed
+ElectroCom61,Push-Switch,Push-Switch,Reviewed
+ElectroCom61,RFID-Scanner,RFID-Scanner,Reviewed
+ElectroCom61,Raindrops-Module,Raindrops-Module,Reviewed
+ElectroCom61,Relay-Module,Relay-Module,Reviewed
+ElectroCom61,Resistor,Resistor,Reviewed
+ElectroCom61,Rocker-Switch,Rocker-Switch,Reviewed
+ElectroCom61,Servo-Motor,Servo-Motor,Reviewed
+ElectroCom61,Soil-Moisture-Sensor,Soil-Moisture-Sensor,Reviewed
+ElectroCom61,Sonar-Sensor,Sonar-Sensor,Reviewed
+ElectroCom61,TCRT5000,TCRT5000,Reviewed
+ElectroCom61,Tact-Switch,Tact-Switch,Reviewed
+ElectroCom61,Taper-Potentiometer,Taper-Potentiometer,Reviewed
+ElectroCom61,Trimmer-Potentiometer,Trimmer-Potentiometer,Reviewed
+ElectroCom61,Water-Sensor,Water-Sensor,Reviewed
+ElectroCom61,Zener-Diode,Zener-Diode,Reviewed
+IoTKITs,Arduino Mega 2560 -Black-,Arduino-Mega,Reviewed
+IoTKITs,Arduino Mega 2560 -Blue-,Arduino-Mega,Reviewed
+IoTKITs,Arduino Mega 2560 -Yellow-,Arduino-Mega,Reviewed
+IoTKITs,Arduino Uno -Black-,Arduino-Uno,Reviewed
+IoTKITs,Arduino Uno -Green-,Arduino-Uno,Reviewed
+IoTKITs,Arduino Uno Camera Shield,Arduino-Uno-Camera-Shield,Reviewed
+IoTKITs,Arduino Uno WiFi Shield,Arduino-Uno-WiFi-Shield,Reviewed
+IoTKITs,Arduino-Due,Arduino-Due,Reviewed
+IoTKITs,Arduino-Micro,Arduino-Micro,Reviewed
+IoTKITs,Arduino-Nano,Arduino-Nano,Reviewed
+IoTKITs,Arduino-ProMini,Arduino-ProMini,Reviewed
+IoTKITs,Arduino-Zero,Arduino-Zero,Reviewed
+IoTKITs,Arduino-leonardo,Arduino-Leonardo,Reviewed
+IoTKITs,ESP32,ESP32,Reviewed
+IoTKITs,Esp8266,ESP8266,Reviewed
+IoTKITs,Jetson Nano,Jetson-Nano,Reviewed
+IoTKITs,Jetson TX2,Jetson-TX2,Reviewed
+IoTKITs,Raspberry Pi 1 B-,Raspberry-Pi-1-B,Reviewed
+IoTKITs,Raspberry Pi 3 B-,Raspberry-Pi-3-B,Reviewed
+IoTKITs,Raspberry-Pi-1-A-,Raspberry-Pi-1-A,Reviewed
+IoTKITs,Raspberry-Pi-2-B,Raspberry-Pi-2-B,Reviewed
+IoTKITs,Raspberry-Pi-3-A-,Raspberry-Pi-3-A,Reviewed
+IoTKITs,Raspberry-Pi-3-B,Raspberry-Pi-3-B,Reviewed
+IoTKITs,Raspberry-Pi-4-B,Raspberry-Pi-4-B,Reviewed
+IoTKITs,Raspberry-Pi-5,Raspberry-Pi-5,Reviewed
+IoTKITs,Raspberry-Pi-Zero,Raspberry-Pi-Zero,Reviewed
+IoTKITs,Raspberry-Pi-Zero-2-W,Raspberry-Pi-Zero-2-W,Reviewed
+IoTKITs,Raspberry-Pi-Zero-W,Raspberry-Pi-Zero-W,Reviewed
+IoTKITs,Raspberry-Pi-Zero-WH,Raspberry-Pi-Zero-WH,Reviewed
+IoTKITs,STM32,STM32,Reviewed
+IoTKITs,TelosB,TelosB,Reviewed
+IoTKITs,Wemos,Wemos,Reviewed
+Mechanical Parts,Bearing,Bearing,Reviewed
+Mechanical Parts,Bolt,Bolt,Reviewed
+Mechanical Parts,Gear,Gear,Reviewed
+Mechanical Parts,Nut,Nut,Reviewed
+Hardware Tools,Adjustable Wrench,Adjustable-Wrench,Reviewed
+Hardware Tools,Allen Key,Allen-Key,Reviewed
+Hardware Tools,Allen Key Set,Allen-Key-Set,Reviewed
+Hardware Tools,Bolt,Bolt,Reviewed
+Hardware Tools,Brush,Brush,Reviewed
+Hardware Tools,Claw Hammer,Claw-Hammer,Reviewed
+Hardware Tools,Cutting Pliers,Cutting-Pliers,Reviewed
+Hardware Tools,Flathead Screwdriver,Flathead-Screwdriver,Reviewed
+Hardware Tools,Hand Saw,Hand-Saw,Reviewed
+Hardware Tools,Knife,Knife,Reviewed
+Hardware Tools,Nail,Nail,Reviewed
+Hardware Tools,Needle-Nose Pliers,Needle-Nose-Pliers,Reviewed
+Hardware Tools,Non Adjustable Wrench,Non-Adjustable-Wrench,Reviewed
+Hardware Tools,Nut,Nut,Reviewed
+Hardware Tools,PTFE Thread Seal Tape,PTFE-Thread-Seal-Tape,Reviewed
+Hardware Tools,Phillips Screwdriver,Phillips-Screwdriver,Reviewed
+Hardware Tools,Regular Pliers,Regular-Pliers,Reviewed
+Hardware Tools,Scissors,Scissors,Reviewed
+Hardware Tools,Screw,Screw,Reviewed
+Hardware Tools,Steel Ruler,Steel-Ruler,Reviewed
+Hardware Tools,Tape Measure,Tape-Measure,Reviewed
+Hardware Tools,Utility Cutter,Utility-Cutter,Reviewed
+Hardware Tools,Vernier Calipers,Vernier-Calipers,Reviewed
+Hardware Tools,Voltage Tester,Voltage-Tester,Reviewed
