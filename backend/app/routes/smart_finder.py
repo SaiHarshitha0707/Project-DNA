@@ -16,8 +16,16 @@ async def analyze_component(
 ):
     """
     Smart Component Finder endpoint matching the frontend's FormData contract.
-    AI models are currently unavailable; searches the MySQL catalog for text queries
-    and gracefully reports unavailability for image recognition.
+    Runs YOLO26n detection on uploaded images, enriches with Qwen3 RAG (if active),
+    and verifies lab stock from MySQL.
     """
     has_image = bool(image and image.filename)
-    return lookup_component_in_database(db, component_name=component_name, has_image=has_image)
+    image_bytes = await image.read() if has_image else None
+    image_type = image.content_type if has_image else None
+    return lookup_component_in_database(
+        db,
+        component_name=component_name,
+        has_image=has_image,
+        image_bytes=image_bytes,
+        image_type=image_type,
+    )

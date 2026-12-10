@@ -265,9 +265,22 @@ def test_reject_workflow_and_smart_finder_graceful_fallback(client: TestClient):
     assert finder_text.json()["ai_available"] is False
     assert finder_text.json()["source"] == "database"
 
-    # Image upload returns graceful 503 since AI is under development
-    finder_img = client.post(
+    # Invalid image bytes return 400 Bad Request
+    finder_bad_img = client.post(
         "/api/smart-finder/analyze",
         files={"image": ("part.png", b"fakepng", "image/png")},
     )
-    assert finder_img.status_code == 503
+    assert finder_bad_img.status_code == 400
+
+    # Valid image upload runs YOLO26n inference cleanly
+    import io
+    from PIL import Image
+    buf = io.BytesIO()
+    Image.new("RGB", (128, 128), color=(220, 220, 220)).save(buf, format="PNG")
+    buf.seek(0)
+    finder_img = client.post(
+        "/api/smart-finder/analyze",
+        files={"image": ("part.png", buf.getvalue(), "image/png")},
+    )
+    assert finder_img.status_code == 200
+    assert finder_img.json()["ai_available"] is True
