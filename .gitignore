@@ -1,0 +1,13 @@
+# Environment & secrets
+.env
+.env.*
+!backend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3

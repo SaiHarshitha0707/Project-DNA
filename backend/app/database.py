@@ -1,3 +1,5 @@
+from pathlib import Path
+
 from sqlalchemy import create_engine
 from sqlalchemy.engine import Engine
 from sqlalchemy.orm import DeclarativeBase, sessionmaker
@@ -22,6 +24,11 @@ def build_engine(database_url: str | None = None) -> Engine:
         kwargs["pool_size"] = settings.db_pool_size
         kwargs["max_overflow"] = settings.db_max_overflow
         kwargs["pool_recycle"] = settings.db_pool_recycle
+        ca_path = Path(__file__).resolve().parent.parent / "ca.pem"
+        if not ca_path.exists():
+            ca_path = Path(__file__).resolve().parent / "ca.pem"
+        if ca_path.exists():
+            kwargs["connect_args"] = {"ssl": {"ca": str(ca_path)}}
     return create_engine(url, **kwargs)
 
 
