@@ -13,6 +13,9 @@ class Settings(BaseSettings):
     app_name: str = "Project DNA API"
     environment: str = "development"  # development | production | test
     log_level: str = "INFO"
+    hf_token: str = ""
+    colab_rag_url: str = ""
+    colab_rag_api_key: str = ""
 
     # Database: prefers DATABASE_URL, then Railway's MYSQL_URL / MYSQL* vars
     database_url: str = ""
